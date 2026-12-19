@@ -119,7 +119,7 @@ export default function CulturalGuide({ items, onSelectItem, initialPrompt }) {
         ...prev,
         {
           role: 'assistant',
-          text: data.text,
+          text: data.answer || data.text || '',
           citations,
         },
       ]);
